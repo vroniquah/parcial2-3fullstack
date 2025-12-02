@@ -2,7 +2,7 @@
 
 import { render, screen, fireEvent } from '@testing-library/react';
 import '@testing-library/jest-dom';
-import ProductCard from '../components/ProductCard'; // Asegúrate de que la ruta sea correcta
+import ProductCard from '../src/components/ProductCard'; // Asegúrate de que la ruta sea correcta
 
 // Mock global.alert para evitar errores en las pruebas
 global.alert = jest.fn();
